@@ -20,11 +20,10 @@ Extra Credit:
 [Midterm Extra Credit](midtermEC.pdf)  
 
 Midterm:  
-[Midterm Review Pages](midtermreview.pdf)  
-[Midterm Review Videos]()  
-[Midterm Questions]()  
+[Midterm Review Pages](Midterm/midtermreview.pdf)  
+[Midterm Questions](Midterm/oldMidterm)  
 
 Final:  
-[Final Questions]()  
+[Final Questions](Final)  
 [Final Content Guide]()   
 
