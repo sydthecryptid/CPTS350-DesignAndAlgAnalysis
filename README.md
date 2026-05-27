@@ -19,7 +19,7 @@ Homework: All solutions or full marks submissions.
 Extra Credit:  
 [Midterm Extra Credit](midtermEC.pdf)  
 
-[PYEDA Project](../SymbolicGraph)
+[PYEDA Project](https://github.com/sydthecryptid/SymbolicGraph)
 
 Midterm:  
 [Midterm Review Pages](Midterm/midtermreview.pdf)  
