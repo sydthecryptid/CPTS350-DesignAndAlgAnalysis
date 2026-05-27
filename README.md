@@ -19,11 +19,13 @@ Homework: All solutions or full marks submissions.
 Extra Credit:  
 [Midterm Extra Credit](midtermEC.pdf)  
 
+[PYEDA Project](../SymbolicGraph)
+
 Midterm:  
 [Midterm Review Pages](Midterm/midtermreview.pdf)  
 [Midterm Questions](Midterm/oldMidterm)  
 
 Final:  
 [Final Questions](Final)  
-[Final Content Guide]()   
+[Final Content Guide](Final/FinalReviewContent.pdf)   
 
